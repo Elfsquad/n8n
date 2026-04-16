@@ -1,12 +1,12 @@
 {
-	"name": "n8n-nodes-elfsquad",
-	"version": "0.1.0",
+	"name": "@elfsquad/n8n-nodes-elfsquad",
+	"version": "0.1.1",
 	"description": "n8n community node for Elfsquad CPQ — entity CRUD, function invocation, and webhook triggers via the Elfsquad Data API",
 	"keywords": ["n8n-community-node-package"],
 	"license": "MIT",
 	"author": {
 		"name": "Elfsquad",
-		"email": "support@elfsquad.io"
+		"email": "johannes@elfsquad.io"
 	},
 	"repository": {
 		"type": "git",
