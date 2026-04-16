@@ -3,3 +3,5 @@ dist/
 *.js.map
 *.tsbuildinfo
 .env
+*.tgz
+.DS_Store

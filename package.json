@@ -10,9 +10,8 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/Elfsquad/n8n-nodes-elfsquad.git"
+		"url": "https://github.com/Elfsquad/n8n.git"
 	},
-	"main": "index.js",
 	"scripts": {
 		"build": "tsc && gulp build:icons",
 		"dev": "tsc --watch",
