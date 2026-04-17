@@ -4,7 +4,7 @@ import type {
 	ILoadOptionsFunctions,
 	IWebhookFunctions,
 	IHttpRequestMethods,
-	IRequestOptions,
+	IHttpRequestOptions,
 	IDataObject,
 } from 'n8n-workflow';
 
@@ -17,7 +17,7 @@ export async function elfsquadApiRequest(
 	body: IDataObject = {},
 	qs: IDataObject = {},
 ): Promise<IDataObject> {
-	const options: IRequestOptions = {
+	const options: IHttpRequestOptions = {
 		method,
 		url: `${BASE_URL}${endpoint}`,
 		headers: {
@@ -33,7 +33,7 @@ export async function elfsquadApiRequest(
 		delete options.body;
 	}
 
-	return this.helpers.requestOAuth2.call(
+	return this.helpers.httpRequestWithAuthentication.call(
 		this,
 		'elfsquadOAuth2Api',
 		options,
